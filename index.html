@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EARTH GUARDIAN AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#071b16;color:white}
+header{text-align:center;padding:22px;background:#103d2b;border-bottom:2px solid #39d98a}
+header h1{color:#55ed9a}
+main{max-width:900px;margin:auto;padding:20px}
+.hero{text-align:center;padding:35px 15px;background:linear-gradient(135deg,#12452f,#087b50);border-radius:18px}
+.hero h2{font-size:28px}
+.hero p{line-height:1.6}
+button{padding:13px 18px;background:#20c879;border:0;border-radius:9px;font-weight:bold;margin-top:12px;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:25px}
+.card{background:#123c2d;padding:20px 12px;text-align:center;border-radius:14px;border:1px solid #286b4b}
+.card span{font-size:35px}
+.card h3{color:#65eaa1}
+.section{margin-top:25px;padding:20px;background:#102e24;border-radius:15px}
+input{width:100%;padding:14px;border-radius:9px;border:1px solid #55b985;font-size:16px}
+#answer{margin-top:15px;line-height:1.7;color:#d2f5df}
+footer{text-align:center;padding:25px;color:#a5c8b3}
+</style>
+</head>
+<body>
+<header>
+<h1>🌍 EARTH GUARDIAN AI</h1>
+<p>Protect Earth. Protect Our Future.</p>
+</header>
+<main>
+<div class="hero">
+<h2>Our Planet, Our Responsibility</h2>
+<p>Working towards a cleaner, greener and safer planet through environmental awareness and technology.</p>
+<button onclick="document.getElementById('assistant').scrollIntoView({behavior:'smooth'})">Explore Environmental AI</button>
+</div>
+
+<div class="cards">
+<div class="card"><span>🌳</span><h3>Tree Guardian</h3><p>Protect forests and encourage tree planting.</p></div>
+<div class="card"><span>💧</span><h3>Water Guardian</h3><p>Save water and prevent pollution.</p></div>
+<div class="card"><span>🌬️</span><h3>Air Guardian</h3><p>Learn about clean air and pollution.</p></div>
+<div class="card"><span>🌎</span><h3>Climate Monitor</h3><p>Understand climate change.</p></div>
+</div>
+
+<div class="section" id="assistant">
+<h2>🤖 Ask Earth Guardian</h2>
+<p>Ask an environmental question:</p>
+<input id="question" placeholder="Example: How can we save water?">
+<button onclick="askEarth()">Ask Question</button>
+<div id="answer"></div>
+</div>
+
+<div class="section">
+<h2>🌱 Our Mission</h2>
+<p>Our mission is to spread environmental awareness, encourage responsible actions and support a sustainable future for everyone.</p>
+</div>
+</main>
+<footer>© 2026 EARTH GUARDIAN AI | Protect Our Planet 🌍</footer>
+
+<script>
+function askEarth(){
+const q=document.getElementById("question").value.toLowerCase().trim();
+const a=document.getElementById("answer");
+if(!q){a.textContent="Please enter a question.";return;}
+let response="Protect nature, reduce waste, conserve resources and encourage your community to take environmental action.";
+if(q.includes("tree")||q.includes("forest"))
+response="Plant native trees, protect forests and avoid unnecessary paper waste.";
+else if(q.includes("water"))
+response="Fix leaking taps, collect rainwater where safe and prevent waste from entering rivers.";
+else if(q.includes("air")||q.includes("pollution"))
+response="Use public transport, save electricity and avoid burning waste.";
+else if(q.includes("climate")||q.includes("global warming"))
+response="Reduce energy waste, protect forests and support cleaner transport.";
+else if(q.includes("plastic"))
+response="Use reusable bags and bottles, avoid single-use plastic and recycle correctly.";
+a.textContent=response;
+}
+</script>
+</body>
+</html>
