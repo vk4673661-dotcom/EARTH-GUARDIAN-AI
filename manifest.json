@@ -1,0 +1,13 @@
+{
+  "background_color": "#f0f8f1",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "EARTH GUARDIAN AI",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "EARTH GUARDIAN",
+  "start_url": "/",
+  "theme_color": "#146b38",
+  "id": "earth-guardian-ai",
+  "description": "A global environmental project to protect forests, clean water, air quality and climate."
+}
